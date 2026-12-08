@@ -114,3 +114,7 @@ Project-level plugins are configured in `.claude/settings.json` (checked into gi
 - main: production (default)
 - staging: pre-production
 - Feature branches → PR to staging → merge to main
+
+## Code graph (graphify MCP)
+
+The `graphify` MCP server (declared in `.mcp.json`) serves a code knowledge graph of the **partsiq** project's 10 repos at `https://graphify.revido.co/mcp/partsiq`. Use it for exact-symbol questions ("who calls `X`", "what does `Y` touch"). It matches names, not meaning, and has no call or import links between repos, so verify cross-repo claims in the source. It signs in with Revido OAuth the first time you use it.
